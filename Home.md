@@ -15,3 +15,5 @@ If you are using os x, you probably already have python installed. Use Python's 
 [Make a HTML5 Platformer with Phaser](http://www.gamedevacademy.org/category/tutorials/html5-gamedev-phaser/)
 
 [Tiled Map Editor](http://www.mapeditor.org/)
+
+[Games made with phaser - source included](http://pgl.ilinov.eu/)
