@@ -11,4 +11,5 @@ If you are using os x, you probably already have python installed. Use Python's 
 
 ###Additional Tools
 [Phaser Side Scroller Tutorial](http://html5hub.com/how-to-make-a-sidescroller-game-with-html5/)
+
 [Tiled Map Editor](http://www.mapeditor.org/)
